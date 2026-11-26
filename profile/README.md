@@ -1,6 +1,7 @@
 # DyoSnap
 
-A light screenshot and screen recording app for macOS and Linux (Wayland: GNOME, KDE Plasma).
+A light screenshot and screen recording app that saves you unnecessary clicks and interactions
+for macOS and Linux (Wayland: GNOME, KDE Plasma).
 Every capture is saved on your computer and copied to the clipboard. No account, no cloud.
 
 - **App and source code:** [pschu13r/dyosnap](https://github.com/pschu13r/dyosnap) (MIT license)
